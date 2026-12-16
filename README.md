@@ -26,3 +26,7 @@ python src/task3.py
 3. Calculated student averages using NumPy.
 4. Compared department salaries using Pandas.
 5. Created four charts using Matplotlib.
+## How to Run
+1. install python
+2. install dependencies using pip install -r requirements.txt
+3. Run tasks
