@@ -1,5 +1,5 @@
 # =====================================================
-# TASK 2: FILES, APIS AND ENVIRONMENT
+# TASK 2: File handling,environment variables and API requests
 # =====================================================
 
 import csv

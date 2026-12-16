@@ -1,5 +1,5 @@
 # =====================================================
-# TASK 3: NUMPY, PANDAS AND MATPLOTLIB
+# TASK 3: NUMPY, PANDAS AND MATPLOTLIB analysis
 # =====================================================
 
 import numpy as np
